@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/470fbdf0-6d89-42dd-b8fc-f6f6fc4aea93" />
 # Dimensional Cognitive Operating System (DCOS)
 
 A research-grade AI orchestration framework inspired by pocket dimensions, cognitive universes, and multi-layer verification.
