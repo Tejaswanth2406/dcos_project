@@ -1,0 +1,268 @@
+[
+  {
+    "memory_id": "a86803bd",
+    "memory_type": "semantic",
+    "query": "How should I build a fusion reactor startup?",
+    "summary": "Analysis of: How should I build a fusion reactor startup?",
+    "session_id": "43f85fe3",
+    "timestamp": 1781353256.3404982,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "fusion",
+      "reactor",
+      "startup"
+    ]
+  },
+  {
+    "memory_id": "e2c4cdc9",
+    "memory_type": "semantic",
+    "query": "Design a civilization that survives for 100,000 years.",
+    "summary": "Analysis of: Design a civilization that survives for 100,000 years.",
+    "session_id": "28edef93",
+    "timestamp": 1781353256.4814777,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "civilization"
+    ]
+  },
+  {
+    "memory_id": "0965dac8",
+    "memory_type": "semantic",
+    "query": "Design a comprehensive strategy to achieve net-zero carbon emissions by 2050.",
+    "summary": "Analysis of: Design a comprehensive strategy to achieve net-zero carbon emissions by 2050.",
+    "session_id": "366ad4ca",
+    "timestamp": 1781353256.6234808,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "strategy"
+    ]
+  },
+  {
+    "memory_id": "59e2cf25",
+    "memory_type": "semantic",
+    "query": "What is the best approach to AI safety?",
+    "summary": "Analysis of: What is the best approach to AI safety?",
+    "session_id": "cedb9353",
+    "timestamp": 1781353256.765957,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "ai",
+      "safety"
+    ]
+  },
+  {
+    "memory_id": "53be3cda",
+    "memory_type": "semantic",
+    "query": "How do I start a technology company?",
+    "summary": "Analysis of: How do I start a technology company?",
+    "session_id": "9e271bda",
+    "timestamp": 1781353256.8474326,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": []
+  },
+  {
+    "memory_id": "1f745261",
+    "memory_type": "semantic",
+    "query": "Simple test query.",
+    "summary": "Analysis of: Simple test query.",
+    "session_id": "5065ab2c",
+    "timestamp": 1781353256.9646442,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": []
+  },
+  {
+    "memory_id": "e8a4c84e",
+    "memory_type": "semantic",
+    "query": "Explain quantum computing strategy for a startup.",
+    "summary": "Analysis of: Explain quantum computing strategy for a startup.",
+    "session_id": "ed3dbdaa",
+    "timestamp": 1781353257.081415,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "startup",
+      "ai",
+      "strategy"
+    ]
+  },
+  {
+    "memory_id": "e107c6c1",
+    "memory_type": "semantic",
+    "query": "What is the most important technology of the next decade?",
+    "summary": "Analysis of: What is the most important technology of the next decade?",
+    "session_id": "db20305f",
+    "timestamp": 1781353257.1627893,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": []
+  },
+  {
+    "memory_id": "364d7272",
+    "memory_type": "semantic",
+    "query": "How do I build a nuclear fusion startup with full regulatory compliance?",
+    "summary": "Analysis of: How do I build a nuclear fusion startup with full regulatory compliance?",
+    "session_id": "b229fe4a",
+    "timestamp": 1781353257.2804694,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "fusion",
+      "startup"
+    ]
+  },
+  {
+    "memory_id": "dc2b3c7f",
+    "memory_type": "semantic",
+    "query": "Design a strategy for a fusion energy startup.",
+    "summary": "Analysis of: Design a strategy for a fusion energy startup.",
+    "session_id": "d4fe6db8",
+    "timestamp": 1781353257.39751,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "fusion",
+      "startup",
+      "energy",
+      "strategy"
+    ]
+  },
+  {
+    "memory_id": "1c5f2d54",
+    "memory_type": "semantic",
+    "query": "How should I build a fusion reactor startup?",
+    "summary": "Analysis of: How should I build a fusion reactor startup?",
+    "session_id": "9d58908c",
+    "timestamp": 1781353265.026574,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "fusion",
+      "reactor",
+      "startup"
+    ]
+  },
+  {
+    "memory_id": "82ab7335",
+    "memory_type": "semantic",
+    "query": "Design a civilization that survives for 100,000 years.",
+    "summary": "Analysis of: Design a civilization that survives for 100,000 years.",
+    "session_id": "f3eb8aa6",
+    "timestamp": 1781353265.1711638,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "civilization"
+    ]
+  },
+  {
+    "memory_id": "b0f63598",
+    "memory_type": "semantic",
+    "query": "Design a comprehensive strategy to achieve net-zero carbon emissions by 2050.",
+    "summary": "Analysis of: Design a comprehensive strategy to achieve net-zero carbon emissions by 2050.",
+    "session_id": "a809c4a4",
+    "timestamp": 1781353265.3137598,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "strategy"
+    ]
+  },
+  {
+    "memory_id": "1f4613ef",
+    "memory_type": "semantic",
+    "query": "What is the best approach to AI safety?",
+    "summary": "Analysis of: What is the best approach to AI safety?",
+    "session_id": "f8684496",
+    "timestamp": 1781353265.4562905,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "ai",
+      "safety"
+    ]
+  },
+  {
+    "memory_id": "422e4d0c",
+    "memory_type": "semantic",
+    "query": "How do I start a technology company?",
+    "summary": "Analysis of: How do I start a technology company?",
+    "session_id": "77f094f9",
+    "timestamp": 1781353265.5377505,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": []
+  },
+  {
+    "memory_id": "b92e9e62",
+    "memory_type": "semantic",
+    "query": "Simple test query.",
+    "summary": "Analysis of: Simple test query.",
+    "session_id": "3d351bbd",
+    "timestamp": 1781353265.6549463,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": []
+  },
+  {
+    "memory_id": "e13c3c34",
+    "memory_type": "semantic",
+    "query": "Explain quantum computing strategy for a startup.",
+    "summary": "Analysis of: Explain quantum computing strategy for a startup.",
+    "session_id": "b4bcab2c",
+    "timestamp": 1781353265.7731483,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "startup",
+      "ai",
+      "strategy"
+    ]
+  },
+  {
+    "memory_id": "62df6399",
+    "memory_type": "semantic",
+    "query": "What is the most important technology of the next decade?",
+    "summary": "Analysis of: What is the most important technology of the next decade?",
+    "session_id": "c50d5602",
+    "timestamp": 1781353265.8547432,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": []
+  },
+  {
+    "memory_id": "9af5c346",
+    "memory_type": "semantic",
+    "query": "How do I build a nuclear fusion startup with full regulatory compliance?",
+    "summary": "Analysis of: How do I build a nuclear fusion startup with full regulatory compliance?",
+    "session_id": "fc4076c0",
+    "timestamp": 1781353265.9716775,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "fusion",
+      "startup"
+    ]
+  },
+  {
+    "memory_id": "45f14a0e",
+    "memory_type": "semantic",
+    "query": "Design a strategy for a fusion energy startup.",
+    "summary": "Analysis of: Design a strategy for a fusion energy startup.",
+    "session_id": "d6c13f3a",
+    "timestamp": 1781353266.0886295,
+    "confidence": 0.9,
+    "access_count": 0,
+    "tags": [
+      "fusion",
+      "startup",
+      "energy",
+      "strategy"
+    ]
+  }
+]
